@@ -1,4 +1,3 @@
-YAML
 
 name: Build JARVIS Vision APK
 
@@ -47,4 +46,3 @@ jobs:
           name: JARVIS-Vision-APK
           path: app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
-          

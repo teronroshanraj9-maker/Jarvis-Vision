@@ -2,7 +2,7 @@ YAML
 
 name: Build JARVIS Vision APK
 
-on:
+"on":
   push:
     branches:
       - main
